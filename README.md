@@ -1,4 +1,4 @@
-# Hi, I am Gourav Yadav!
+# Hi, I am Gaurav Yadav!
 
 ## About Me
 
